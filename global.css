@@ -1,0 +1,132 @@
+@font-face {
+    src: url(MEDIA/CreatoDisplay-Bold.otf);
+    font-family: Creato-Bold;
+}
+@font-face {
+    src: url(MEDIA/CreatoDisplay-Regular.otf);
+    font-family: Creato-Reg;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    /* border: 3px solid red; */
+    margin: auto;
+    width: 100vw;
+    /* height: 100vh; */
+    height: auto;
+    align-items: flex-sart;
+    justify-content: flex-start;
+    box-sizing: border-box;
+    padding: 2em;
+    /* gap: 2em; */
+    font-family: Creato-Reg;
+    cursor: url(MEDIA/cursors/site-cursor-thicc.png), auto;
+}
+.banner {
+    display: flex;
+    position: fixed;
+    top: 1.5em;
+    left: 1.5em;
+    /* border: 3px solid orange; */
+    /* width: auto; */
+    width: 96.5vw; /*why is it going off the screen ;-;*/
+    height: auto;
+    justify-content: space-between;
+}
+.text {
+    display: inline-block;
+    width: auto;
+    height: auto;
+    line-height: .69em;
+    /* border: 3px solid blue; */
+}
+.header {
+    font-size: 2em;
+    color: #ff0073;
+    /* text-shadow: 0px 0px 5px white, 0px 0px 5px white, 0px 0px 5px white, 0px 0px 5px white, 0px 0px 5px white, 0px 0px 5px white,0px 0px 5px white, 0px 0px 5px white, 0px 0px 5px white, 0px 0px 5px white, 0px 0px 5px white, 0px 0px 5px white; */
+    /* cursor: url(MEDIA/cursors/KF-logo-pink-downsized.png), auto; */
+}
+a:hover {
+    cursor: url(MEDIA/cursors/diag-up.png), auto;
+}
+.bottom-banner {
+    display: flex;
+    flex-direction: column;
+    /* border: 3px solid orange; */
+    width: 100%;
+    height: auto;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 1.5em;
+    margin-top: 3.5em;
+    cursor: url(MEDIA/cursors/cursor_up.png), auto;
+}
+.top-button {
+    display: flex;
+    flex-direction: column;
+    position: relative;
+    border: 3px solid #ff0073;
+    border-radius: 2em;
+    width: 2em;
+    aspect-ratio: 1/1;
+    align-items: center;
+    justify-content: center;
+    align-self: center;
+    color: #ff0073;
+    transition: .1s ease-in-out;
+}
+.top {
+    font-size: 2em;
+    position: absolute;
+    top: .35em;
+    /* border: 1px solid blue; */
+}
+.top-button:hover {
+    background-color: #ff0073;
+    color: white;
+    transition: .1s ease-in-out;
+}
+.hand-coded-claim {
+    display: flex;
+    flex-direction: row;
+    width: auto;
+    height: auto;
+    font-style: italic;
+    color: #9e9e9e;;
+    font-size: .75em;
+    align-self: center;
+    text-align: center;
+}
+.hand-coded-claim:before {
+    content: 'Website 100% hand-coded by Kara Faulkner. No AI was used in the production of this site <3 \a Thanks again for stopping by!';
+    white-space: pre;
+}
+.pop-my-ult {
+    display: flex;
+    flex-direction: row;
+    width: auto;
+    height: auto;
+    align-items: center;
+    justify-content: space-between;
+    align-self: flex-end;
+    /* border: 3px solid yellow; */
+    gap: 1em;
+}
+.secret {
+    font-size: .75em;
+    color: #ff0073;;
+}
+.secret:before {
+    content: 'click here to be directed to an alternative layout of my portfolio! 👀 →';
+}
+.alt {
+    font-size: 3em;
+    cursor: url(MEDIA/cursors/cursor-white-bg.png), auto;
+}
+
+/*how do I style this? v*/
+/* title {
+    border: 3px solid black;
+    background-color: white;
+} */

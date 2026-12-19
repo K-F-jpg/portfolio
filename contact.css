@@ -1,0 +1,44 @@
+a {
+    text-decoration: none;
+    color: #ff0073;
+}
+a:hover {
+    text-decoration: underline;
+}
+.text.nav>a:is(:nth-child(2)) {
+    text-decoration: underline;
+    color: black;
+}
+.content {
+    display: flex;
+    flex-direction: column;
+    /* border: 3px solid yellow; */
+    width: 100%;
+    height: auto;
+    margin-top: 3em;
+    align-items: flex-end;
+    justify-content: flex-start;
+    gap: 3em;
+}
+.description {
+    display: flex;
+    flex-direction: column;
+    width: auto;
+    height: auto;
+    /* border: 3px solid green; */
+    color: #ff0073;
+    margin-top: 2em;
+    align-self: flex-end;
+}
+.desc, .nav {
+    line-height: 1.5em;
+    text-align: right;
+}
+.desc {
+    font-size: 1.1em;
+}
+.contact-info {
+    font-size: 2.5em;
+    color: #ff0073;
+    line-height: 1.5em;
+}

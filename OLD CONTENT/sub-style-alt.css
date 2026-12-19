@@ -81,6 +81,7 @@ img {
     height: auto;
     line-height: .69em;
     /* background-color: white; */
+    border: 3px solid blue;
 }
 .text-box:is(:nth-child(1)) {
     font-size: 5em;
@@ -128,7 +129,7 @@ img {
 .text-content-box {
     display: flex;
     flex-direction: column;
-    /* border: 3px solid yellow; */
+    border: 3px solid yellow;
     width: auto;
     height: auto;
     /* line-height: 1.05em; */
